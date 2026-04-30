@@ -1,0 +1,9 @@
+results/
+layernorm_benchmark
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+*.o
+__pycache__/
+*.pyc
+.DS_Store
