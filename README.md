@@ -121,7 +121,7 @@ cuda-layernorm/
 
 ---
 
-## Running on ASU SOL HPC
+## Running on HPC
 
 ```bash
 # Clone and submit
